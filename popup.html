@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blur Ads on LinkedIn (Unofficial)</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="header">
+      <div class="logo">
+        <div class="logo-icon">🚫</div>
+        <h1>Blur Ads on LinkedIn</h1>
+      </div>
+      <div class="version">v1.0.0 · Unofficial</div>
+    </div>
+
+    <div class="status-section">
+      <div class="status-indicator" id="statusIndicator">
+        <div class="status-dot" id="statusDot"></div>
+        <span class="status-text" id="statusText">Active</span>
+      </div>
+    </div>
+
+    <div class="controls-section">
+      <div class="control-group">
+        <div class="control-header">
+          <label class="switch">
+            <input type="checkbox" id="enabledToggle" checked>
+            <span class="slider"></span>
+          </label>
+          <span class="control-label">Enable visual blur on LinkedIn</span>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <div class="control-header">
+          <span class="control-label">Blur Intensity</span>
+          <span class="control-value" id="blurValue">8px</span>
+        </div>
+        <input type="range" id="blurIntensity" min="2" max="15" value="8" class="slider-input">
+      </div>
+    </div>
+
+    <div class="actions-section">
+      <button class="btn-action" id="reportIssue">
+        <span class="btn-icon">🐛</span>
+        Report Issue
+      </button>
+      <button class="btn-action secondary" id="helpLegal">
+        <span class="btn-icon">📘</span>
+        Help & Legal
+      </button>
+    </div>
+
+    <div class="footer">
+      <div class="links">
+        <a href="#" id="githubLink">GitHub</a>
+      </div>
+      <p class="legal-note">
+        Unofficial visual tool — blurs sponsored content only on LinkedIn. No data leaves your browser.
+      </p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

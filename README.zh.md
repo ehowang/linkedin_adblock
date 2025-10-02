@@ -109,10 +109,6 @@ linkedin_adblock/
 - 检查在大页面上的性能表现
 - 测试设置在浏览器会话之间的持久性
 
-## 许可协议
-
-本项目使用 MIT 许可证，详情请参见 LICENSE 文件。
-
 ## 免责声明
 
 Blur Ads on LinkedIn 为非官方视觉工具，与 LinkedIn 无关。请在遵守 LinkedIn 服务条款的前提下合理使用。

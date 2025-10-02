@@ -109,10 +109,6 @@ Settings are stored in Chrome sync storage. Developers can manually adjust value
 - Check performance with large pages
 - Test settings persistence across browser sessions
 
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ## Disclaimer
 
 Blur Ads on LinkedIn is an unofficial visual helper and is not affiliated with LinkedIn. Use it responsibly and in accordance with LinkedIn's Terms of Service.
